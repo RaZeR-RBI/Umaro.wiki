@@ -1,6 +1,7 @@
 # General
 * Perform a code cleanup and split/move/optimize the UI logic to make it more readable
-* Add in-app help and tooltips
+* Add in-app help, tooltips and UI cues
+* Add input validation
 * Add multiple document support
 
 # Interface
