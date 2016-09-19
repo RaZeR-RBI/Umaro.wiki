@@ -3,6 +3,7 @@
 * Add in-app help, tooltips and UI cues
 * Add input validation
 * Add multiple document support
+* Expose the animations collection in AnimationContainer with a custom iterator to improve code readability
 
 # Interface
 * Add scrollbars to ZoomBoxes to allow image pan (like in popular image editors)
