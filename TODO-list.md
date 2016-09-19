@@ -6,6 +6,7 @@
 * Expose the animations collection in AnimationContainer with a custom iterator to improve code readability
 
 # Interface
+* Add animation control buttons to the preview window
 * Add scrollbars to ZoomBoxes to allow image pan (like in popular image editors)
 * Implement a custom menu control with automatic styling to clean the main form's code from styling code
 * Implement a custom tab control for Animations/Frames window to allow styling (current solution is temporary)
