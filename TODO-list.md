@@ -1,0 +1,13 @@
+# General
+* Perform a code cleanup and split/move/optimize the UI logic to make it more readable
+* Add in-app help and tooltips
+* Add multiple document support
+
+# Interface
+* Add scrollbars to ZoomBoxes to allow image pan (like in popular image editors)
+* Implement a custom menu control with automatic styling to clean the main form's code from styling code
+* Implement a custom tab control for Animations/Frames window to allow styling (current solution is temporary)
+* (Possibly) Redo the UI layout in a more intuitive way
+
+# Saving/loading
+* Add PNG metadata support (unite the source PNG with animation info to keep everything in one viewable file)
