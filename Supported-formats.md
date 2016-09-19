@@ -7,11 +7,12 @@
 * XML
 * Plain Text
 
-# XML format description
+# XML format description (XMLFormatter.cs)
 Each animation corresponds to "Animation" node. It has two sub-nodes - Name and Frames.
 
 "Frames" node contains a collection of "Frame" node, which has sub-nodes "X", "Y", "Width", "Height" and "Delay".
 
-# Plain Text format description
-In order to process this file, you must read it line-by-line.
+# Plain Text format description (PlainTextFormatter.cs)
+In order to process this type of file, you must read it line-by-line.
+
 Each new animation starts with line "Animation [name]", followed by series of frames, described in format "Frame [X],[Y],[Width],[Height] [Delay]".
