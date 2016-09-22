@@ -15,6 +15,7 @@ Each formatter inherits the base abstract factory class named FileFormatter, whi
 To read animation data, use the Read method - it needs a path to file and an AnimationContainer instance.
 
 # Example code
+```C#
     //Create an AnimationContainer
     AnimationContainer charAnims = new AnimationContainer();
 
@@ -23,4 +24,4 @@ To read animation data, use the Read method - it needs a path to file and an Ani
 
     //Get an animation named "walk" from this container
     AnimationInfo walkAnim = charAnims["walk"];
-    
+```
