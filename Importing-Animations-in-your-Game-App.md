@@ -22,5 +22,5 @@ To read animation data, use the Read method - it needs a path to file and an Ani
     XMLFormatter.Instance.Read("theCharacter.xml", charAnims);
 
     //Get an animation named "walk" from this container
-    AnimationInfo walkAnim = charAnims.Animations["walk"];
+    AnimationInfo walkAnim = charAnims["walk"];
     
